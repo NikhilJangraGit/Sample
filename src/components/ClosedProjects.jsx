@@ -61,7 +61,7 @@ export default function InfiniteProjectCarousel() {
   // Mobile pe 100% slide hoga, Desktop pe 33.333% slide hoga
   const translateValue = isMobile 
     ? `calc(-${currentIndex * 100}% - ${currentIndex * 24}px)` 
-    : `calc(-${currentIndex * 33}% - ${currentIndex * 12}px)`;
+    : `calc(-${currentIndex * 33}% - ${currentIndex * 16}px)`;
 
   return (
     <div className="w-full overflow-hidden relative py-12 bg-white select-none">
