@@ -1,0 +1,6 @@
+@import "tailwindcss";
+svg{
+    width: 12px;
+    height: 12px;
+    fill: #06a957;
+}
