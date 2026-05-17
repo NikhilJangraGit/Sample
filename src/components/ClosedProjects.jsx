@@ -73,7 +73,7 @@ export default function InfiniteProjectCarousel() {
       {/* Main Centered Container */}
       {/* max-w-[1128px] keeps exactly 3 items of 360px width + gaps perfectly inside desktop */}
       <div 
-        className="max-w-[80%] mx-auto overflow-hidden px-3"
+        className="max-w-[1128px] mx-auto overflow-hidden px-3"
         onMouseEnter={() => setIsPaused(true)}
         onMouseLeave={() => setIsPaused(false)}
       >
